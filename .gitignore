@@ -1,0 +1,6 @@
+# Compilados
+*.o
+**/bin/*
+**/obj/*
+!**/bin/.gitkeep
+!**/obj/.gitkeep
